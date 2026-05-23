@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
    <description></description>
-   <name>in_password</name>
+   <name>in_Password</name>
    <tag></tag>
    <elementGuidId>88bdbb20-4b8a-4dee-af16-897bc7d34d1b</elementGuidId>
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value></value>
       </entry>
       <entry>
          <key>XPATH</key>
