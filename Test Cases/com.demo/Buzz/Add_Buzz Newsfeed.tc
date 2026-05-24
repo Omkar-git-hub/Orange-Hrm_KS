@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Add_Buzz Newsfeed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9777f574-4ddf-4fe9-9071-d88fd7aa1897</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3201112d-0b4c-4e86-91dd-11b72c10f62b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4525845a-ea7e-4b17-9849-b1b6aab991c6</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Buzz'</defaultValue>
+      <description></description>
+      <id>3201112d-0b4c-4e86-91dd-11b72c10f62b</id>
+      <masked>false</masked>
+      <name>menu</name>
+   </variable>
+   <variable>
+      <defaultValue>'Hello I am here.'</defaultValue>
+      <description></description>
+      <id>4525845a-ea7e-4b17-9849-b1b6aab991c6</id>
+      <masked>false</masked>
+      <name>whats_on_your_mind</name>
+   </variable>
+</TestCaseEntity>
